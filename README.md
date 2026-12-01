@@ -1,111 +1,107 @@
 <p align="center">
   <code>&lt;Matheus /&gt;</code>
-</p><h1 align="center">Matheus Souza Pinto</h1><h3 align="center">Desenvolvedor Full Stack · Bacharel em Ciência da Computação</h3><p align="center">
-  Desenvolvimento de aplicações web, integrações e soluções orientadas a dados.<br />
-  Experiência com React, JavaScript, APIs REST e evolução de produtos digitais.
+</p><h1 align="center">Matheus Souza Pinto</h1><p align="center">
+  <strong>Desenvolvedor Full Stack · Integrações · Dados</strong>
+</p><p align="center">
+  Desenvolvo aplicações web e desktop que transformam regras de negócio em soluções úteis.<br />
+  React e Node.js no desenvolvimento web. Python, PySide6 e SQLite em projetos autorais.
 </p><p align="center">
   <a href="https://www.linkedin.com/in/matheus-souza-pinto78">
-    <img alt="LinkedIn de Matheus Souza Pinto" src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&amp;logo=linkedin&amp;logoColor=5EEAD4" />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&amp;logo=linkedin&amp;logoColor=5EEAD4" />
   </a>
   <a href="mailto:devmatheussouza80@gmail.com">
-    <img alt="Entrar em contato por e-mail" src="https://img.shields.io/badge/E--mail-0B1220?style=for-the-badge&amp;logo=gmail&amp;logoColor=5EEAD4" />
+    <img alt="Enviar e-mail" src="https://img.shields.io/badge/E--mail-0B1220?style=for-the-badge&amp;logo=gmail&amp;logoColor=5EEAD4" />
   </a>
   <a href="https://www.credly.com/users/matheus-souza-pinto/badges#credly">
-    <img alt="Ver certificações no Credly" src="https://img.shields.io/badge/Credly-0B1220?style=for-the-badge&amp;logo=credly&amp;logoColor=5EEAD4" />
+    <img alt="Certificações no Credly" src="https://img.shields.io/badge/Credly-0B1220?style=for-the-badge&amp;logo=credly&amp;logoColor=5EEAD4" />
   </a>
 </p><p align="center">
   <a href="#sobre-mim">Sobre mim</a> ·
-  <a href="#experiencia">Experiência</a> ·
-  <a href="#stack">Tecnologias</a> ·
+  <a href="#tecnologias">Tecnologias</a> ·
   <a href="#projetos">Projetos</a> ·
-  <a href="#formacao">Formação</a> ·
+  <a href="#experiência">Experiência</a> ·
+  <a href="#no-github">GitHub</a> ·
   <a href="#contato">Contato</a>
-</p><a id="sobre-mim"></a>
-Sobre mim
-Sou desenvolvedor de software em Mococa, São Paulo, bacharel em Ciência da Computação pela UNIFEOB e técnico em Informática pela ETEC João Baptista de Lima Figueiredo.
-
-Atuo na ManejeBem / Impactools, desenvolvendo funcionalidades que conectam atendimento, comunicação e análise de dados. Meu trabalho envolve transformar regras de negócio em interfaces claras, integrar serviços e organizar informações para apoiar a operação e a tomada de decisão.
-
-Tenho interesse em todo o ciclo de desenvolvimento: entender a necessidade, implementar a solução, investigar problemas e aprimorar a experiência de uso. Valorizo código legível, componentes reutilizáveis e decisões técnicas adequadas ao contexto de cada aplicação.
-
-Atualmente, também desenvolvo projetos com Python, PySide6 e SQLite e aprofundo meus conhecimentos em arquitetura de software e testes automatizados.
-
-<a id="experiencia"></a>
-Experiência e contribuições
-Desenvolvimento de software · ManejeBem / Impactools
-Contribuo para a evolução de uma plataforma de atendimento e gestão, trabalhando com interfaces React, integrações e recursos de consulta e análise de dados.
-- Atendimento e comunicação: desenvolvimento e manutenção de chats, mensageria em tempo real, histórico de conversas e recursos de mídia.
-- Fluxos de trabalho: evolução de perfis, formulários, registros de atendimento e agendamentos, com atenção à navegação e à redução de etapas.
-- Dados e relatórios: implementação de filtros, dashboards, tabelas de análise e exportações para Excel e PDF.
-- Performance: uso de paginação, carregamento incremental e virtualização para trabalhar com grandes volumes de registros.
-- Qualidade e manutenção: investigação de bugs, validação de fluxos e evolução contínua de funcionalidades com Git e revisão de código.
-<a id="stack"></a>
+</p>Sobre mim
+Sou desenvolvedor na ManejeBem / Impactools, em Mococa, São Paulo. Trabalho com aplicações web, integrações e recursos de análise de dados, conectando as necessidades da operação ao desenvolvimento do produto.
+- No trabalho: interfaces React, APIs REST, formulários, comunicação em tempo real e relatórios.
+- Nos projetos autorais: aplicações desktop com Python e organização de regras de negócio.
+- Nos estudos: TypeScript, arquitetura de software, testes automatizados e engenharia de dados.
+Valorizo interfaces claras, código legível e soluções que façam sentido para quem usa.
 Tecnologias
-Linguagens
 <p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&amp;logo=python&amp;logoColor=60A5FA" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-0B1220?style=for-the-badge&amp;logo=php&amp;logoColor=A5B4FC" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge" />
-</p>Ecossistema de desenvolvimento
-<p>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" />
   <img alt="React" src="https://img.shields.io/badge/React-0B1220?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" />
-  <img alt="Redux" src="https://img.shields.io/badge/Redux-0B1220?style=flat-square&amp;logo=redux&amp;logoColor=A78BFA" />
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0B1220?style=flat-square&amp;logo=nodedotjs&amp;logoColor=86EFAC" />
-  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0B1220?style=flat-square&amp;logo=firebase&amp;logoColor=FFCA28" />
-  <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-0B1220?style=flat-square&amp;logo=googlebigquery&amp;logoColor=60A5FA" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-0B1220?style=flat-square&amp;logo=git&amp;logoColor=FB923C" />
-</p>Área	Tecnologias e ferramentas
-Front-end	React, Redux, React Query, React Router, HTML5, CSS3 e Sass
+  <img alt="Python" src="https://img.shields.io/badge/Python-0B1220?style=flat-square&amp;logo=python&amp;logoColor=60A5FA" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-0B1220?style=flat-square&amp;logo=php&amp;logoColor=A5B4FC" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-0B1220?style=flat-square&amp;logo=mysql&amp;logoColor=5EEAD4" />
+</p>Área	Tecnologias que utilizo
+Front-end	React, Redux, React Query, React Router, HTML, CSS e Sass
 Back-end e APIs	Node.js, NestJS, Express, PHP, Python e APIs REST
-Dados e persistência	MySQL, BigQuery, Firestore e SQLite
-Integrações e comunicação	Firebase, Firebase Storage, PubNub e Twilio
-Relatórios e exportações	XLSX, ExcelJS e jsPDF
-Versionamento e ferramentas	Git, GitHub, npm e Yarn
+Dados	MySQL, BigQuery, Firestore e SQLite
+Integrações	Firebase, Firebase Storage, PubNub e Twilio
+Desktop	Python, Qt / PySide6 e SQLite
 
 
 <details>
-  <summary><strong>Outras experiências e estudos em andamento</strong></summary>- Desktop: desenvolvimento de aplicações com Python, Qt / PySide6 e SQLite.
+<summary><strong>Outras ferramentas e experiências</strong></summary>- Relatórios e exportações: XLSX, ExcelJS, jsPDF e dashboards.
+- Performance de interfaces: virtualização, paginação e carregamento incremental.
+- Versionamento e ferramentas: Git, GitHub, npm e Yarn.
 - Mobile: experiência com Flutter.
-- Engenharia de software: aprofundamento em TypeScript, arquitetura de aplicações e testes automatizados.
-- Dados e cloud: interesse em engenharia de dados, AWS e Google Cloud.
-</details><a id="projetos"></a>
-Projetos e iniciativas
-Arxon · Aplicação desktop em desenvolvimento
-Projeto autoral voltado à organização de projetos de segurança contra incêndio. O desenvolvimento reúne cadastro de edificações, estruturação de regras e cálculos e planejamento de recursos para visualização de plantas e geração de relatórios.
+- Interesses em dados e cloud: engenharia de dados, AWS e Google Cloud.
+</details>Projetos
+Arxon · Em desenvolvimento
+Aplicação desktop autoral para organizar projetos de segurança contra incêndio, com cadastro de edificações, modelagem de regras e cálculos. Visualização de plantas e geração de relatórios fazem parte da evolução planejada.
 
-Tecnologias: Python · PySide6 · SQLite
+Python · PySide6 · SQLite
+Foco em modelagem de domínio e separação entre interface e regras de negócio.
+Projetos públicos
+Projeto	O que você encontra
+Fluxo de caixa	Projeto acadêmico em equipe para registrar movimentações e acompanhar o saldo. PHP, JavaScript, CSS e SQL.
+Dashboard financeiro	Continuação do projeto de fluxo de caixa, com visualização de dados em Power BI.
+Projetos integrados · UNIFEOB	Trabalhos em equipe envolvendo automação, gestão, problemas urbanos e coleta de lixo eletrônico.
 
-Foco técnico: modelagem de domínio, separação entre interface e regras de negócio e organização de uma aplicação desktop.
-Dashboard de fluxo de caixa
-Projeto pessoal para organizar e visualizar informações financeiras, reunindo interface web e tratamento de dados em uma aplicação de gestão.
 
-Tecnologias: HTML · CSS · JavaScript · PHP
+Explorar todos os repositórios →
+Experiência
+Desenvolvedor Full Stack · ManejeBem / Impactools
 
-Foco técnico: apresentação de indicadores, organização das informações e integração entre interface e back-end.
-Dados e tecnologia na formação acadêmica
-Experiências acadêmicas com Big Data aplicado à análise de risco de evasão escolar, soluções para descarte de lixo eletrônico e projetos de automação.
-
-Foco técnico: análise de dados, resolução de problemas e aplicação de conceitos de computação em diferentes contextos.
-<p>
-  <a href="https://github.com/Matheuswbz78?tab=repositories">
-    <img alt="Explorar os repositórios de Matheus Souza Pinto" src="https://img.shields.io/badge/Explorar_reposit%C3%B3rios-0B1220?style=for-the-badge&amp;logo=github&amp;logoColor=5EEAD4" />
-  </a>
-</p>
-<a id="formacao"></a>
-Formação e certificações
-- Bacharelado em Ciência da Computação — UNIFEOB.
+Contribuo para a evolução de uma plataforma de atendimento e gestão, do desenvolvimento de interfaces à integração com serviços e recursos de análise de dados.
+<details>
+<summary><strong>Ver frentes de atuação e contribuições</strong></summary>- Atendimento e comunicação: chats, mensageria em tempo real, histórico de conversas e recursos de mídia.
+- Fluxos de trabalho: perfis, formulários, registros de atendimento e agendamentos, com atenção à navegação.
+- Dados e relatórios: filtros, dashboards, tabelas de análise e exportações para Excel e PDF.
+- Performance: paginação, carregamento incremental e virtualização de grandes listas.
+- Qualidade: investigação de bugs, validação de fluxos e manutenção contínua de funcionalidades.
+</details><details>
+<summary><strong>Formação e certificações</strong></summary>- Bacharel em Ciência da Computação — UNIFEOB.
 - Técnico em Informática — ETEC João Baptista de Lima Figueiredo.
-- Certificações e badges: consulte meu perfil no Credly.
-<a id="contato"></a>
-Vamos conversar
-Tenho interesse em oportunidades e projetos que envolvam desenvolvimento web, integrações, dados e evolução de produtos digitais.
-Canal	Contato
-LinkedIn	matheus-souza-pinto78
-E-mail	devmatheussouza80@gmail.com
-GitHub	Matheuswbz78
+- Formação Cientista de Dados: O Curso Completo — Udemy, 2025.
+- React.js e Next.js: intermediário e avançado — Udemy, 2024.
+- Consultar certificações e badges no Credly.
+</details>No GitHub
 
-
+<details>
+<summary><strong>Ver estatísticas e linguagens dos repositórios públicos</strong></summary>Os cartões abaixo usam os dados públicos do GitHub. As linguagens refletem os repositórios publicados; minha stack de trabalho está descrita em Tecnologias.
 <p align="center">
-  <sub>Software pensado para quem usa. Código preparado para evoluir.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Matheuswbz78&amp;theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Matheuswbz78&amp;theme=github" />
+    <img width="340" alt="Estatísticas públicas: estrelas, commits, pull requests, issues e repositórios com contribuições" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Matheuswbz78&amp;theme=github" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Matheuswbz78&amp;theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Matheuswbz78&amp;theme=github" />
+    <img width="340" alt="Linguagens mais presentes nos repositórios públicos" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Matheuswbz78&amp;theme=github" />
+  </picture>
+</p>
+<sub>Cartões dinâmicos por <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
+</details>Contato
+Vamos conversar sobre desenvolvimento web, integrações, dados e evolução de produtos digitais.
+- LinkedIn: matheus-souza-pinto78
+- E-mail: devmatheussouza80@gmail.com
+<p align="center">
+  <sub>Software pensado para quem usa. Código preparado para evoluir.</sub><br />
+  <a href="#matheus-souza-pinto"><sub>Voltar ao topo ↑</sub></a>
 </p>
